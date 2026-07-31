@@ -1,0 +1,56 @@
+/*========== HISTORY ==========*/
+
+.history{
+    padding:90px 10%;
+    background:#111;
+}
+
+.history-subtitle{
+    text-align:center;
+    max-width:800px;
+    margin:20px auto 60px;
+    color:#cfcfcf;
+    line-height:1.8;
+}
+
+.timeline{
+    border-left:4px solid #D71920;
+    padding-left:30px;
+}
+
+.timeline-item{
+    position:relative;
+    margin-bottom:45px;
+}
+
+.timeline-item::before{
+    content:"";
+    position:absolute;
+    left:-40px;
+    top:5px;
+    width:18px;
+    height:18px;
+    border-radius:50%;
+    background:#D71920;
+}
+
+.timeline-item span{
+    color:#FFD700;
+    font-weight:bold;
+    font-size:18px;
+}
+
+.timeline-item h3{
+    color:#fff;
+    margin:10px 0;
+}
+
+.timeline-item p{
+    color:#cfcfcf;
+    line-height:1.7;
+}
+
+.champion{
+    border-left:4px solid gold;
+    padding-left:20px;
+}

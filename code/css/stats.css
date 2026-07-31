@@ -1,0 +1,45 @@
+/*========== SEASON STATS ==========*/
+
+.stats{
+    padding:90px 10%;
+    background:#111;
+    text-align:center;
+}
+
+.stats-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:30px;
+    margin-top:50px;
+}
+
+.stat-card{
+    background:rgba(255,255,255,0.05);
+    border:1px solid rgba(255,255,255,0.08);
+    border-radius:20px;
+    padding:40px 25px;
+    backdrop-filter:blur(12px);
+    transition:.35s ease;
+}
+
+.stat-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 25px rgba(215,25,32,.35);
+}
+
+.stat-card i{
+    font-size:42px;
+    color:#D71920;
+    margin-bottom:20px;
+}
+
+.stat-card h3{
+    font-size:48px;
+    color:#fff;
+    margin-bottom:10px;
+}
+
+.stat-card p{
+    color:#cfcfcf;
+    font-size:18px;
+}

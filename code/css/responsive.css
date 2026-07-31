@@ -1,0 +1,462 @@
+/* ==========================================
+   TABLETS (992px)
+========================================== */
+@media (max-width: 992px){
+
+    section{
+        padding:70px 40px;
+    }
+
+    .navbar{
+        padding:18px 40px;
+    }
+
+    .nav-links{
+        gap:18px;
+    }
+
+    .logo h2{
+        font-size:24px;
+    }
+
+    .hero h1{
+        font-size:58px;
+        letter-spacing:2px;
+    }
+
+    .hero p{
+        font-size:20px;
+    }
+
+    .hero-buttons{
+        gap:15px;
+    }
+
+    .btn-primary,
+    .btn-secondary{
+        padding:14px 28px;
+        font-size:16px;
+    }
+
+     .history-grid,
+    .match-container,
+    .stats-container{
+        grid-template-columns:1fr;
+        gap:30px;
+    }
+
+    .timeline{
+        padding-left:20px;
+    }
+
+    .timeline-content{
+        padding:20px;
+    }
+
+    .match-card{
+        padding:25px;
+    }
+
+    .teams{
+        gap:35px;
+    }
+
+    .team img{
+        width:80px;
+    }
+
+    .stats-grid{
+        grid-template-columns:repeat(2,1fr);
+        gap:25px;
+    }
+
+    .stat-card{
+        padding:30px;
+    }
+
+    .stat-number{
+        font-size:42px;
+    }
+
+    .players-grid,
+    .store-grid{
+        grid-template-columns:repeat(2,1fr);
+        gap:25px;
+    }
+
+    .player-card,
+    .product-card{
+        padding:20px;
+    }
+
+    .player-card img,
+    .product-card img{
+        width:100%;
+        height:auto;
+    }
+
+    .gallery-grid{
+        column-count:2;
+        column-gap:15px;
+    }
+
+        .squad-grid{
+        grid-template-columns:repeat(3,1fr);
+        gap:20px;
+    }
+
+    .fanzone-grid{
+        grid-template-columns:repeat(2,1fr);
+        gap:25px;
+    }
+
+    .footer-container{
+        grid-template-columns:repeat(2,1fr);
+        gap:30px;
+    }
+
+
+}
+
+
+
+/* ==========================================
+   MOBILE (768px)
+========================================== */
+@media (max-width:768px){
+
+    section{
+        padding:60px 20px;
+    }
+
+    .navbar{
+        padding:15px 20px;
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .logo{
+        justify-content:center;
+    }
+
+    .logo img{
+        width:42px;
+        height:42px;
+    }
+
+    .logo h2{
+        font-size:22px;
+    }
+
+    .nav-links{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:14px;
+    }
+
+    .nav-links a{
+        font-size:15px;
+    }
+
+    .login-btn{
+        padding:9px 18px;
+    }
+
+    .hero{
+        padding:120px 20px 80px;
+        height:auto;
+        min-height:100vh;
+    }
+
+    .hero h1{
+        font-size:42px;
+        line-height:1.2;
+        letter-spacing:1px;
+    }
+
+    .hero p{
+        font-size:18px;
+    }
+
+    .hero-buttons{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .btn-primary,
+    .btn-secondary{
+        width:220px;
+        text-align:center;
+    }
+
+    .scroll-indicator{
+        display:none;
+    }
+
+    .history-grid,
+    .match-container,
+    .stats-container{
+        grid-template-columns:1fr;
+    }
+
+    .timeline{
+        padding-left:15px;
+    }
+
+    .timeline-item{
+        margin-bottom:30px;
+    }
+
+    .timeline-content{
+        padding:18px;
+    }
+
+    .teams{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .vs{
+        font-size:22px;
+    }
+
+    .team img{
+        width:70px;
+    }
+
+    .match-details{
+        text-align:center;
+    }
+
+    .stats-grid{
+        grid-template-columns:1fr;
+        gap:20px;
+    }
+
+    .stat-card{
+        padding:25px;
+    }
+
+    .stat-number{
+        font-size:36px;
+    }
+
+    .players-grid,
+    .store-grid{
+        grid-template-columns:1fr;
+        gap:20px;
+    }
+
+    .player-card,
+    .product-card{
+        max-width:380px;
+        margin:auto;
+    }
+
+    .player-info h3{
+        font-size:22px;
+    }
+
+    .player-info p{
+        font-size:15px;
+    }
+
+    .product-details h3{
+        font-size:20px;
+    }
+
+    .product-details p{
+        font-size:15px;
+    }
+
+    .gallery-grid{
+        column-count:1;
+    }
+
+    .gallery-grid img{
+        margin-bottom:15px;
+    }
+
+    .squad-grid{
+        grid-template-columns:repeat(2,1fr);
+        gap:18px;
+    }
+
+    .squad-card{
+        padding:18px;
+    }
+
+    .squad-card img{
+        width:100px;
+        height:100px;
+    }
+
+    .search-box{
+        width:100%;
+    }
+
+    .search-box input{
+        width:100%;
+    }
+
+    .filter-buttons{
+        display:flex;
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:10px;
+    }
+
+    .fanzone-grid{
+        grid-template-columns:1fr;
+    }
+
+    .fan-card{
+        padding:20px;
+    }
+
+    .poll-options{
+        gap:10px;
+    }
+
+    .footer-container{
+        grid-template-columns:1fr;
+        text-align:center;
+    }
+
+    .footer-social{
+        justify-content:center;
+    }
+
+
+}
+
+
+/* ==========================================
+   SMALL PHONES (480px)
+========================================== */
+@media (max-width:480px){
+
+    .navbar{
+        padding:12px 15px;
+    }
+
+    .nav-links{
+        gap:10px;
+    }
+
+    .nav-links a{
+        font-size:14px;
+    }
+
+    .hero h1{
+        font-size:32px;
+    }
+
+    .hero p{
+        font-size:16px;
+    }
+
+    .btn-primary,
+    .btn-secondary{
+        width:100%;
+        max-width:260px;
+        padding:12px 20px;
+        font-size:15px;
+    }
+
+    .timeline-content{
+        padding:15px;
+    }
+
+    .timeline-content h3{
+        font-size:18px;
+    }
+
+    .timeline-content p{
+        font-size:14px;
+    }
+
+    .team img{
+        width:60px;
+    }
+
+    .team h3{
+        font-size:18px;
+    }
+
+    .match-card{
+        padding:18px;
+    }
+
+    .stat-card{
+        padding:20px;
+    }
+
+    .stat-number{
+        font-size:30px;
+    }
+
+    .stat-title{
+        font-size:15px;
+    }
+
+    .player-card,
+    .product-card{
+        padding:15px;
+    }
+
+    .player-info h3,
+    .product-details h3{
+        font-size:18px;
+    }
+
+    .player-info p,
+    .product-details p{
+        font-size:14px;
+    }
+
+    .buy-btn{
+        width:100%;
+    }
+
+    .gallery-grid img{
+        border-radius:10px;
+    }
+
+    .squad-grid{
+        grid-template-columns:1fr;
+    }
+
+    .squad-card{
+        max-width:320px;
+        margin:auto;
+    }
+
+    .filter-buttons button{
+        width:100%;
+    }
+
+    .fan-card{
+        padding:18px;
+    }
+
+    .vote-btn{
+        width:100%;
+    }
+
+    .footer-container{
+        gap:20px;
+    }
+
+    .footer-logo h2{
+        font-size:22px;
+    }
+
+    .footer-links a{
+        font-size:14px;
+    }
+
+    .footer-bottom{
+        font-size:13px;
+    }
+}

@@ -1,0 +1,41 @@
+.next-match{
+    padding:80px 10%;
+    background:#111;
+    text-align:center;
+}
+
+.section-title{
+    color:#D71920;
+    font-size:40px;
+    margin-bottom:50px;
+}
+
+.match-card{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(255,255,255,0.05);
+    border-radius:20px;
+    padding:40px;
+    box-shadow:0 0 20px rgba(215,25,32,.2);
+}
+
+.team img{
+    width:120px;
+}
+
+.team h3{
+    color:white;
+    margin-top:15px;
+}
+
+.match-info h3{
+    color:#D71920;
+    font-size:40px;
+}
+
+.match-info p{
+    color:#ddd;
+    margin-top:10px;
+    font-size:18px;
+}

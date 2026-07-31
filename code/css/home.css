@@ -1,0 +1,171 @@
+/* HERO SECTION */
+
+.hero{
+    height:90vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero h1{
+    font-size: 80px;
+    font-weight: 800;
+    color: white;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    text-shadow: 0 0 20px rgba(215,25,32,0.8);
+}
+
+.hero p{
+    margin-top:20px;
+    font-size:22px;
+    color:#f2f2f2;
+    font-weight:500;
+}
+
+.hero button{
+    padding:14px 30px;
+    border:none;
+    border-radius:30px;
+    background:#D71920;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+}
+
+
+.hero{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+
+    background-image:
+        linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.75)),
+        url("../images/banners/trophy.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+
+.overlay{
+    position:absolute;
+    inset:0;
+
+    background:rgba(0,0,0,0.55);
+}
+
+.hero-content{
+    position:relative;
+    z-index:2;
+}
+
+.hero h1{
+    font-size:72px;
+    color:#fff;
+    letter-spacing:4px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:22px;
+    color:#ddd;
+    margin-bottom:35px;
+}
+
+.hero-buttons{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+}
+
+.welcome-text{
+    color:#ff4d2d;
+    font-size:18px;
+    font-weight:600;
+    text-transform:uppercase;
+    letter-spacing:2px;
+    margin-bottom:15px;
+}
+
+.btn-primary,
+.btn-secondary{
+
+    padding:15px 35px;
+
+    border-radius:40px;
+
+    font-weight:600;
+
+    transition:.3s;
+}
+
+.btn-primary{
+
+    background:#D71920;
+
+    color:white;
+}
+
+.btn-secondary{
+
+    background:transparent;
+
+    border:2px solid white;
+
+    color:white;
+}
+
+.btn-primary:hover{
+
+    background:#b50f17;
+}
+
+.btn-secondary:hover{
+
+    background:white;
+
+    color:black;
+}
+.btn-primary,
+.btn-secondary{
+    transition:0.35s ease;
+}
+
+.btn-primary:hover{
+    transform:translateY(-5px);
+    box-shadow:0 0 25px rgba(215,25,32,0.8);
+}
+
+.btn-secondary:hover{
+    transform:translateY(-5px);
+    background:white;
+    color:black;
+}
+.scroll-indicator{
+    position: absolute;
+    bottom: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    color: white;
+    font-size: 15px;
+    z-index: 2;
+    animation: bounce 1.5s infinite;
+}
+
+.scroll-indicator i{
+    font-size:20px;
+}
