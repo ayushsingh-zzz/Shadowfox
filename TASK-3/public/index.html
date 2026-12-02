@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f7f7f2" />
+  <meta name="description" content="A calmer way to reunite lost belongings with their owners." />
+  <title>FoundIt — Good things find their way back</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="announcement"><span class="announcement-dot"></span> A little help goes a long way. Keep an eye out for each other.</div>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="FoundIt home"><span class="brand-mark">f.</span><span>foundit<span class="brand-period">.</span></span></a>
+    <nav class="main-nav"><a class="active" href="#browse">Browse items</a><a href="#how-it-works">How it works</a></nav>
+    <div class="header-actions"><button class="button button-light" id="auth-button">Sign in</button><a class="button button-light hidden" id="account-link" href="/account.html">My account</a><a class="button button-light hidden" id="admin-link" href="/admin.html">Admin</a><button class="button button-dark header-cta" data-open-report>＋ Post an item</button></div>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> THE COMMUNITY LOST & FOUND</div>
+        <h1>Lost something?<br><em>Let's bring it</em><br>back to you.</h1>
+        <p class="hero-description">A familiar face, a helpful stranger, a small bit of luck. FoundIt makes it easier for good things to find their way home.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#browse">Explore the board <span>↗</span></a><button class="button button-light" data-open-report>＋ Report an item</button></div>
+        <div class="hero-note"><span class="avatar-stack"><i>J</i><i>A</i><i>M</i></span><span><strong>A community effort.</strong> Every little lead matters.</span></div>
+      </div>
+      <div class="hero-art" aria-label="Illustration of a lost key being found">
+        <div class="art-sun"></div><div class="art-card art-card-back"><span class="art-tiny-label">FOUND TODAY</span><div class="art-key">⌁</div><span class="art-card-caption">A set of keys<br><b>Near the library</b></span></div>
+        <div class="art-card art-card-front"><span class="art-sticker">FOUND<br>IT!</span><div class="art-bag">◒</div><div class="art-front-text"><span>GOOD THINGS</span><strong>find their<br>way back.</strong></div></div>
+        <div class="art-spark spark-one">✳</div><div class="art-spark spark-two">✳</div><div class="art-caption">A little lost.<br>A little less lost.</div>
+      </div>
+    </section>
+
+    <section class="stats-strip wrap" aria-label="Community statistics">
+      <div class="stats-intro">A little progress,<br><strong>one item at a time.</strong></div>
+      <div class="stat"><strong id="stat-total">—</strong><span>Items shared</span></div>
+      <div class="stat"><strong id="stat-lost">—</strong><span>Still looking</span></div>
+      <div class="stat"><strong id="stat-found">—</strong><span>Waiting for owners</span></div>
+      <div class="stat"><strong id="stat-reunited">—</strong><span>Back where they belong</span></div>
+    </section>
+
+    <section class="board-section" id="browse">
+      <div class="wrap">
+        <div class="section-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span> THE COMMUNITY BOARD</div><h2>Maybe it's <em>right here.</em></h2><p class="section-subtitle">Browse recent posts or leave a note about something you've misplaced.</p></div><button class="button button-dark desktop-post" data-open-report>＋ Post an item</button></div>
+        <div class="toolbar"><label class="search-box"><span>⌕</span><input id="search" type="search" placeholder="Try “blue bottle” or “library”…" autocomplete="off"><kbd>/</kbd></label><div class="filter-pills" role="group" aria-label="Filter by listing type"><button class="filter-pill selected" data-type="all">Everything</button><button class="filter-pill" data-type="lost">Lost</button><button class="filter-pill" data-type="found">Found</button></div><select id="category-filter" aria-label="Filter by category"><option>All categories</option><option>Electronics</option><option>Accessories</option><option>Stationery</option><option>Clothing</option><option>Personal items</option><option>Other</option></select></div>
+        <div class="results-line"><span id="result-count">A few things to look through</span><span class="sort-note">NEWEST FIRST ↘</span></div>
+        <div class="item-grid" id="item-grid"><div class="loading-state">Gathering the community's posts<span>…</span></div></div>
+        <div class="empty-state hidden" id="empty-state"><div class="empty-icon">⌕</div><h3>Nothing here just yet.</h3><p>Try a different search, or be the first to post about it.</p><button class="button button-dark" data-open-report>＋ Post an item</button></div>
+      </div>
+    </section>
+
+    <section class="how-section wrap" id="how-it-works"><div class="how-heading"><div class="eyebrow"><span class="eyebrow-line"></span> SMALL STEPS, BIG RELIEF</div><h2>It's as easy as<br><em>one, two, found.</em></h2><p>No complicated process. Just people helping people.</p></div><div class="steps"><article class="step"><span class="step-number">01</span><div class="step-icon">↗</div><h3>Post a note</h3><p>Tell the community what went missing or what you've picked up. A few details can make all the difference.</p></article><article class="step"><span class="step-number">02</span><div class="step-icon">⌕</div><h3>Spot a match</h3><p>Look through recent posts. Search by item, category or the place it was last seen.</p></article><article class="step"><span class="step-number">03</span><div class="step-icon">♡</div><h3>Make the connection</h3><p>Send a claim request with a detail only the owner would know. Then arrange a safe handover.</p></article></div></section>
+  </main>
+  <footer class="site-footer"><a class="brand" href="#top"><span class="brand-mark">f.</span><span>foundit<span class="brand-period">.</span></span></a><span>Made for the things that matter to someone.</span><a href="#top">Back to top ↑</a></footer>
+
+  <div class="modal-backdrop hidden" id="report-modal" role="dialog" aria-modal="true" aria-labelledby="report-title"><div class="modal"><button class="modal-close" data-close-modal aria-label="Close">×</button><div class="eyebrow"><span class="eyebrow-line"></span> ADD TO THE BOARD</div><h2 id="report-title">Let's get it <em>out there.</em></h2><p class="modal-intro">A few details help the right person recognise it.</p><form id="report-form"><div class="type-switch"><label><input type="radio" name="type" value="lost" checked><span>I've lost something</span></label><label><input type="radio" name="type" value="found"><span>I've found something</span></label></div><label class="field-label">What is it called?<input name="title" maxlength="70" placeholder="e.g. Blue water bottle" required></label><div class="field-row"><label class="field-label">Category<select name="category" required><option value="">Choose one</option><option>Electronics</option><option>Accessories</option><option>Stationery</option><option>Clothing</option><option>Personal items</option><option>Other</option></select></label><label class="field-label">When?<input name="date" type="date" required></label></div><label class="field-label">Where was it lost or found?<input name="location" maxlength="100" placeholder="e.g. Central Library, first floor" required></label><label class="field-label">A few helpful details<textarea name="description" rows="3" maxlength="500" placeholder="Colour, brand, stickers, or anything that makes it recognisable…" required></textarea></label><div class="field-label photo-field"><span>Add a photo <span class="field-hint">(optional)</span></span><label class="photo-upload" for="item-photo"><span class="photo-upload-icon">＋</span><span><strong>Choose a photo</strong><small>JPG, PNG or WebP · up to 2 MB</small></span><input id="item-photo" name="photo" type="file" accept="image/jpeg,image/png,image/webp"></label><div id="photo-preview" class="photo-preview hidden"><img id="photo-preview-image" alt="Selected item preview"><button type="button" id="remove-photo" class="remove-photo">Remove photo ×</button></div></div><p class="privacy-note">Sign in first to publish. Your account email is kept private.</p><div class="form-message" id="report-message" role="status"></div><button class="button button-dark submit-button" type="submit">Publish to the board <span>↗</span></button><p class="privacy-note">Your email is not shown publicly. Please don't include sensitive personal information.</p></form></div></div>
+
+  <div class="modal-backdrop hidden" id="claim-modal" role="dialog" aria-modal="true" aria-labelledby="claim-title"><div class="modal"><button class="modal-close" data-close-modal aria-label="Close">×</button><div class="eyebrow"><span class="eyebrow-line"></span> MAKE A CONNECTION</div><h2 id="claim-title">Could this be <em>yours?</em></h2><p class="modal-intro" id="claim-item-name">Send a note to the person who posted this item.</p><form id="claim-form"><input type="hidden" name="itemId"><label class="field-label">How do you know it's yours?<textarea name="message" rows="3" minlength="10" maxlength="500" placeholder="Share a detail that isn't in the public post…" required></textarea></label><div class="form-message" id="claim-message" role="status"></div><button class="button button-dark submit-button" type="submit">Send claim request <span>↗</span></button><p class="privacy-note">Only the listing owner should use your email to follow up about this item.</p></form></div></div>
+
+  <div class="modal-backdrop hidden" id="auth-modal" role="dialog" aria-modal="true" aria-labelledby="auth-title"><div class="modal"><button class="modal-close" data-close-modal aria-label="Close">×</button><div class="eyebrow"><span class="eyebrow-line"></span> YOUR FOUNDIT ACCOUNT</div><h2 id="auth-title">Good to have you <em>here.</em></h2><div class="type-switch auth-switch"><label><input type="radio" name="authMode" value="login" checked><span>Sign in</span></label><label><input type="radio" name="authMode" value="register"><span>Create account</span></label></div><form id="auth-form"><label class="field-label hidden" id="auth-name-wrap">Your name<input name="name" maxlength="70" autocomplete="name" placeholder="Your name"></label><label class="field-label">Email address<input name="email" type="email" maxlength="120" autocomplete="email" placeholder="you@example.com" required></label><label class="field-label">Password<input name="password" type="password" minlength="8" autocomplete="current-password" placeholder="At least 8 characters" required></label><div class="form-message" id="auth-message" role="status"></div><button class="button button-dark submit-button" type="submit" id="auth-submit">Sign in <span>↗</span></button></form></div></div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
